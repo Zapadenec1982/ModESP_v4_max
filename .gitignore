@@ -71,3 +71,6 @@ tools/package-lock.json
 tools/package.json
 ota_test/
 sdkconfig.esp32.bak
+
+# host test build dirs
+tests/host/build*/
